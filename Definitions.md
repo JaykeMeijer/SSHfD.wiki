@@ -1,5 +1,7 @@
 Definitions are used to describe functionality sets for a device. For example, a definition can add a number of sets of functions related to the OS of the device. Another example is a definition that adds Git functions to a device.
 
+A number of default definitions are provided with the program. It is also possible to create your own definition, to support more specific devices.
+
 # Creating definitions
 
 A definition is a `json` file located in `[root]/definitions` and must have the following structure:
