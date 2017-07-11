@@ -27,4 +27,4 @@ The functions object looks as follows:
 
 If a function set name is used if several definitions, these will be merged into one function set.
 
-The function object describes a specific function. For more information on function objects, see 
+The function object describes a specific [function](https://github.com/JaykeMeijer/SSHfD/wiki/Functions). See the Wiki page for function on the different types of functions.
